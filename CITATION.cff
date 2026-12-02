@@ -3,10 +3,11 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "Brasil, Recife, Avenida Professor Moraes Rego: FloodCar in-vehicle road-flood dataset"
 version: "v1.0"
+doi: "10.5281/zenodo.24754757"
 date-released: "2026-12-02"
 license: CC-BY-4.0
 repository-code: "https://github.com/ygsl2/brasil-recife-avenida-professor-moraes-rego"
-url: "https://github.com/ygsl2/brasil-recife-avenida-professor-moraes-rego"
+url: "https://doi.org/10.5281/zenodo.24754757"
 keywords:
   - urban flooding
   - road condition

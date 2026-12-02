@@ -1,5 +1,7 @@
 # Brasil, Recife, Avenida Professor Moraes Rego
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24754757.svg)](https://doi.org/10.5281/zenodo.24754757)
+
 **FloodCar in-vehicle road-flood dataset.** Every frame of one smartphone video recorded from inside a car in
 Recife, Pernambuco (PE), Brazil, in two versions: the original frame and the frame processed by the
 FloodCar road-condition model (instance masks, class and confidence). The original video is attached to the
@@ -71,15 +73,17 @@ want an area removed, please open an issue.
 
 ## How to cite
 
-de Lima, Y.G.S., Cavalcanti, D.J.M.: Brasil, Recife, Avenida Professor Moraes Rego: FloodCar in-vehicle road-flood dataset (v1.0). GitHub (2026). https://github.com/ygsl2/brasil-recife-avenida-professor-moraes-rego
+de Lima, Y.G.S., Cavalcanti, D.J.M.: Brasil, Recife, Avenida Professor Moraes Rego: FloodCar in-vehicle road-flood dataset (v1.0). Zenodo (2026). https://doi.org/10.5281/zenodo.24754757
 
 ```bibtex
 @misc{floodcar_brasil_recife_avenida_professor_moraes_rego,
   author       = {de Lima, Yulle Gustavo Siqueira and Cavalcanti, David Junio Mota},
   title        = {Brasil, Recife, Avenida Professor Moraes Rego: FloodCar in-vehicle road-flood dataset},
   year         = {2026},
+  publisher    = {Zenodo},
   version      = {v1.0},
-  url          = {https://github.com/ygsl2/brasil-recife-avenida-professor-moraes-rego}
+  doi          = {10.5281/zenodo.24754757},
+  url          = {https://doi.org/10.5281/zenodo.24754757}
 }
 ```
 
